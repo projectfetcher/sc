@@ -1,7 +1,7 @@
 name: LinkedIn Job Scraper
 on:
   schedule:
-    - cron: '27 15 * * *'
+    - cron: '47 6,18 * * *'
   workflow_dispatch:
 jobs:
   scrape:
